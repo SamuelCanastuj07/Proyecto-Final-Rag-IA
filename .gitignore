@@ -1,0 +1,5 @@
+venv/
+.env
+repo_clonado/
+__pycache__/
+*.pyc
